@@ -1,0 +1,170 @@
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            min-height:100vh;
+            background:#020617;
+            color:white;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            overflow:hidden;
+        }
+
+        /* Yulduzlar */
+        body::before{
+            content:"";
+            position:fixed;
+            inset:0;
+
+            background-image:
+                radial-gradient(white 1px, transparent 1px),
+                radial-gradient(white 2px, transparent 2px);
+
+            background-size:70px 70px,150px 150px;
+            opacity:.4;
+
+            animation:stars 80s linear infinite;
+            pointer-events:none;
+        }
+
+        @keyframes stars{
+            from{transform:translateY(0);}
+            to{transform:translateY(-600px);}
+        }
+
+        .wrapper{
+            width:100%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+        }
+
+        h1{
+            margin-bottom:30px;
+            font-size:50px;
+            color:white;
+            text-shadow:0 0 20px cyan;
+        }
+
+        .card{
+
+            width:520px;
+
+            background:rgba(255,255,255,.08);
+
+            backdrop-filter:blur(12px);
+
+            border:1px solid rgba(255,255,255,.15);
+
+            border-radius:25px;
+
+            color:white;
+
+            transition:.4s;
+
+        }
+
+        /* Hover effekti */
+        .card:hover{
+
+            transform:translateY(-12px);
+
+            box-shadow:
+            0 0 20px cyan,
+            0 0 50px #9333ea;
+
+        }
+
+        .card-header{
+
+            background:transparent;
+
+            border:none;
+
+            text-align:center;
+
+            padding:25px;
+
+        }
+
+        .product-name{
+
+            font-size:38px;
+
+            color:#38bdf8;
+
+            font-weight:bold;
+
+        }
+
+        .price{
+
+            color:#22c55e;
+
+            font-size:35px;
+
+            font-weight:bold;
+
+        }
+
+        .info{
+
+            font-size:22px;
+
+            margin:20px 0;
+
+        }
+
+        .color-circle{
+
+            width:18px;
+
+            height:18px;
+
+            border-radius:50%;
+
+            background:gray;
+
+            display:inline-block;
+
+            margin-right:8px;
+
+        }
+
+        .btn-custom{
+
+            width:100%;
+            border-radius:30px;
+            font-size:18px;
+            font-weight:bold;
+            transition:.3s;
+
+        }
+
+        .btn-custom:hover{
+
+            transform:scale(1.05);
+
+            box-shadow:0 0 20px cyan;
+
+        }
+
+        hr{
+            border-color:rgba(255,255,255,.2);
+        }
+
+         .title a{
+            text-decoration:none;
+            color:inherit;
+        }
+
+        .category-box a{
+            text-decoration: none;
+            color: inherit;
+        }

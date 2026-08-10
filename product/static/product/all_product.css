@@ -1,0 +1,186 @@
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            min-height:100vh;
+            color:white;
+            overflow-x:hidden;
+            background:#020617;
+        }
+
+        @keyframes galaxy{
+
+            0%{
+                background-position:0% 50%;
+            }
+
+            50%{
+                background-position:100% 50%;
+            }
+
+            100%{
+                background-position:0% 50%;
+            }
+
+        }
+
+        body::before{
+            content:"";
+            position:fixed;
+            inset:0;
+
+            background-image:
+            radial-gradient(white 1px,transparent 1px),
+            radial-gradient(white 2px,transparent 2px);
+
+            background-size:70px 70px,150px 150px;
+
+            opacity:.4;
+
+            animation:stars 80s linear infinite;
+
+            pointer-events:none;
+        }
+
+        @keyframes stars{
+
+            from{
+                transform:translateY(0);
+            }
+
+            to{
+                transform:translateY(-600px);
+            }
+
+        }
+
+        .title{
+
+            font-size:55px;
+            font-weight:bold;
+            text-shadow:0 0 20px cyan;
+
+        }
+
+        .category-box span{
+
+            margin:8px;
+            padding:12px 20px;
+            border-radius:30px;
+            font-size:16px;
+
+            transition:.4s;
+
+        }
+
+        .category-box span:hover{
+
+            transform:scale(1.1);
+
+            box-shadow:0 0 20px gold;
+
+        }
+
+        .card{
+
+            background:rgba(255,255,255,.08);
+
+            backdrop-filter:blur(12px);
+
+            border:1px solid rgba(255,255,255,.15);
+
+            border-radius:25px;
+
+            color:white;
+
+            transition:.4s;
+
+        }
+
+        .card:hover{
+
+            transform:translateY(-12px);
+
+            box-shadow:
+            0 0 20px cyan,
+            0 0 50px #9333ea;
+
+        }
+
+        .card-title{
+
+            font-size:28px;
+
+            font-weight:bold;
+
+            color:#38bdf8;
+
+        }
+
+        .price{
+
+            color:#22c55e;
+
+            font-size:28px;
+
+            font-weight:bold;
+
+        }
+
+        .color-box{
+
+            width:18px;
+
+            height:18px;
+
+            display:inline-block;
+
+            border-radius:50%;
+
+            background:gray;
+
+            margin-right:8px;
+
+        }
+
+        .card-footer{
+
+            background:transparent;
+
+            border:none;
+
+        }
+
+        .btn-custom{
+
+            width:100%;
+
+            border-radius:30px;
+
+            font-weight:bold;
+
+            transition:.3s;
+
+        }
+
+        .btn-custom:hover{
+
+            transform:scale(1.05);
+
+            box-shadow:0 0 20px cyan;
+
+        }
+
+        .title a{
+            text-decoration:none;
+            color:inherit;
+        }
+
+        .category-box a{
+            text-decoration: none;
+            color: inherit;
+        }
